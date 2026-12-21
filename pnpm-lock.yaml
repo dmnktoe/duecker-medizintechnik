@@ -15,8 +15,8 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       '@directus/sdk':
-        specifier: ^27.0.0
-        version: 27.0.0
+        specifier: ^28.0.0
+        version: 28.0.0
       '@directus/visual-editing':
         specifier: ^2.0.0
         version: 2.0.0
@@ -1266,8 +1266,8 @@ packages:
     resolution: {integrity: sha512-Vd/9EVDiu6PPJt9yAh6roZP6El1xHrdvIVGjyBsHR0RYwNHgL7FJPyIIW4fANJNG6FtyZfvlRPpFI4ZM/lubvw==}
     engines: {node: '>=18'}
 
-  '@directus/sdk@27.0.0':
-    resolution: {integrity: sha512-aoBjJgU9ewYQiLXQQExoahl5pAJew+BImSJhFOmZbgT5a8SdFwv+NIvIeBKoThmVYNK6BsxpwKGO11aKGvirhQ==}
+  '@directus/sdk@28.0.0':
+    resolution: {integrity: sha512-UQ0MXD2rKxM84W/h3vb/LnNHX6qqgZEo3hs97aPhsWE8igucGOWJUzCjfxmI87zJIDXxwy4tJDpM/DE6JZXGrw==}
     engines: {node: '>=22'}
 
   '@directus/visual-editing@2.0.0':
@@ -9025,7 +9025,7 @@ snapshots:
 
   '@csstools/css-tokenizer@3.0.4': {}
 
-  '@directus/sdk@27.0.0': {}
+  '@directus/sdk@28.0.0': {}
 
   '@directus/visual-editing@2.0.0':
     dependencies:
